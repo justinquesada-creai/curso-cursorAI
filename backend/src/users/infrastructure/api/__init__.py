@@ -1,0 +1,2 @@
+"""FastAPI infrastructure for users"""
+

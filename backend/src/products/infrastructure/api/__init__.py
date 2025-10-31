@@ -1,0 +1,7 @@
+"""FastAPI infrastructure for products"""
+
+
+
+
+
+
